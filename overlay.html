@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ArtDonate — OBS overlay</title>
+  <style>
+    *{box-sizing:border-box}html,body{margin:0;background:transparent;overflow:hidden;font-family:Arial,sans-serif}
+    #alert{position:absolute;left:30px;bottom:30px;min-width:320px;max-width:560px;padding:20px 24px;border:1px solid #a78bfa;border-radius:18px;background:linear-gradient(135deg,rgba(35,20,61,.96),rgba(17,12,31,.96));color:#fff;box-shadow:0 12px 45px #0008;opacity:0;transform:translateY(25px);transition:opacity .25s,transform .25s}
+    #alert.show{opacity:1;transform:translateY(0)}.top{font-size:13px;color:#c4b5fd;text-transform:uppercase;letter-spacing:2px}.name{font-size:27px;font-weight:800;margin:8px 0}.amount{color:#f0abfc;font-weight:800}.message{font-size:17px;line-height:1.35;overflow-wrap:anywhere}
+  </style>
+</head>
+<body>
+  <div id="alert"><div class="top">Новый донат · ArtDonate</div><div class="name" id="name">Аноним</div><div class="amount" id="amount">⭐ 50 Stars</div><div class="message" id="message"></div></div>
+  <script src="overlay.js"></script>
+</body>
+</html>
