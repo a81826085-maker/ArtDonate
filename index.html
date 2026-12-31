@@ -8,5 +8,5 @@
 <label for="nickname">Имя на стриме</label><input id="nickname" maxlength="32" placeholder="Как тебя подписать?">
 <label for="message">Сообщение</label><textarea id="message" maxlength="180" rows="3" placeholder="Напиши пару слов..."></textarea>
 <button id="pay" class="primary">Перейти к оплате <span>→</span></button><p class="hint" id="status">Оплата проходит через Telegram. Внутренней валюты нет.</p></div>
-<div class="note"><span>✦</span> Спасибо за поддержку! Донат не обязателен — просто наслаждайся стримом.</div></section>
+<details class="server-settings"><summary>⚙ Настройка сервера ArtDonate</summary><p>Вставь адрес Cloudflare Worker (workers.dev), затем проверь соединение.</p><label for="serverUrl">Адрес сервера</label><input id="serverUrl" type="url" inputmode="url" placeholder="https://artdonate-api.example.workers.dev"><button id="connectServer" type="button">Проверить и подключить</button><p class="hint" id="serverStatus">Адрес сохраняется в этом браузере.</p></details><div class="note"><span>✦</span> Спасибо за поддержку! Донат не обязателен — просто наслаждайся стримом.</div></section>
 <footer>© <span id="year"></span> ArtDonate <span>•</span> Сделано для стримов</footer></main><script src="app.js"></script></body></html>
