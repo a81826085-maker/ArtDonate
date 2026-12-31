@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#11111b"><title>ArtDonate — поддержать стрим</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="top"><a class="brand" href="./"><span class="logo">A</span> ArtDonate</a><span class="live"><i></i> Поддержка стрима</span></header>
+<main><section class="hero"><div class="eyebrow">ТВОЯ ПОДДЕРЖКА — МОЯ МОТИВАЦИЯ</div><h1>Поддержи стрим.<br><em>Попади в эфир.</em></h1><p class="lead">Отправь донат через Telegram Stars — сообщение появится на стриме.</p>
+<div class="panel"><div class="panel-head"><div><h2>Отправить Stars</h2><p>Выбери сумму и напиши сообщение</p></div><span class="star">★</span></div>
+<div class="amounts"><button data-amount="25">25 ★</button><button data-amount="50" class="selected">50 ★</button><button data-amount="100">100 ★</button><button data-amount="250">250 ★</button></div>
+<label for="custom">Или своя сумма</label><input id="custom" type="number" min="1" max="100000" placeholder="Количество Stars">
+<label for="nickname">Имя на стриме</label><input id="nickname" maxlength="32" placeholder="Как тебя подписать?">
+<label for="message">Сообщение</label><textarea id="message" maxlength="180" rows="3" placeholder="Напиши пару слов..."></textarea>
+<button id="pay" class="primary">Перейти к оплате <span>→</span></button><p class="hint" id="status">Оплата проходит через Telegram. Внутренней валюты нет.</p></div>
+<div class="note"><span>✦</span> Спасибо за поддержку! Донат не обязателен — просто наслаждайся стримом.</div></section>
+<footer>© <span id="year"></span> ArtDonate <span>•</span> Сделано для стримов</footer></main><script src="app.js"></script></body></html>
